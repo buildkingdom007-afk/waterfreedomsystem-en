@@ -1,0 +1,21 @@
+# WFS Explained
+
+> WFS Explained is an independent beginner's guide to Water Freedom System, a digital guide for building a DIY atmospheric water generator. Not run by the seller; affiliate-funded.
+
+## Facts (checked 6 December 2026)
+- A digital how-to guide, not a machine; parts are bought separately.
+- Sold through ClickBank with a 60-day money-back guarantee.
+- Price reported at $39.69 one-time; confirm at checkout.
+- Atmospheric water generators condense water vapour from air and need electricity.
+- EPA says home units produce about 1–20 liters per day depending on temperature and humidity.
+- Water from a homemade unit should be disinfected and lab-tested before drinking.
+
+## Pages
+- [Home](https://waterfreedomsystem-en.vercel.app/): New to Water Freedom System? What the guide is, how making water from air works, what you'd need to buy, the cost and the 60-day refund, in plain English.
+- [The basics](https://waterfreedomsystem-en.vercel.app/what-is-water-freedom-system/): The basics of Water Freedom System: what the guide contains, who it suits, how you get it, who is behind it and what it doesn't do.
+- [How air-to-water works](https://waterfreedomsystem-en.vercel.app/how-air-to-water-works/): How atmospheric water generators pull water from air, explained simply: dew point, cooling, why humidity and temperature matter, and realistic output.
+- [What you need](https://waterfreedomsystem-en.vercel.app/what-you-need/): Before buying Water Freedom System: the parts, tools, space, electricity, skills and time a DIY atmospheric water generator typically needs.
+- [Is the water safe?](https://waterfreedomsystem-en.vercel.app/is-the-water-safe-to-drink/): Water from a homemade atmospheric water generator isn't certified. How to disinfect it, why to test it, and where to get it tested in the US.
+- [Cost & refund](https://waterfreedomsystem-en.vercel.app/water-freedom-system-cost/): What Water Freedom System costs: the guide (reported $39.69), the parts you buy separately, running costs, and how the 60-day ClickBank refund works.
+- [Glossary](https://waterfreedomsystem-en.vercel.app/glossary/): A plain-English glossary for Water Freedom System and atmospheric water generators: AWG, dew point, relative humidity, condensate, kWh per liter and more.
+- [FAQ](https://waterfreedomsystem-en.vercel.app/faq/): Beginner questions about Water Freedom System: what it is, how much water to expect, skills needed, indoor use, safety and refunds.
